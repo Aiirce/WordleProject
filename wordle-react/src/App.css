@@ -1,0 +1,134 @@
+.title{
+  font-family: Georgia,serif;
+  margin-bottom:30px;
+  color:#1f4f6f;
+}
+.subtitle{
+  font-family: Georgia,serif;
+    margin-top:0;
+    margin-bottom:35px;
+
+    color:#6c8293;
+    font-style:italic;
+
+}
+.buttonVisual{
+    font-family: Georgia,serif;
+  color:#ffffff;
+}
+body{
+    margin:0;
+    background:#f8f7f3;
+    font-family:Georgia, serif;
+    color:#ffffff;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 25px;
+}
+
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.row {
+  display: flex;
+  gap: 5px;
+}
+
+.tile {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #555;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.controls {
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-top:35px;
+    margin-bottom:30px;
+  }
+
+.controls input {
+  width: 200px;
+  padding: 10px;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+.controls button {
+  padding: 10px 18px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.overlay{
+  position: fixed;
+  inset: 0;
+  background :rgba(0,0,0,0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items:center;
+}
+.popup{
+  background: white;
+  color: black;
+  padding:30px;
+  border-radius:12px;
+  width:300px;
+  text-align:center;
+}
+.message{
+  margin-top:20px;
+  text-align:center;
+}
+.game-buttons button{
+  border-radius:12px;
+  padding:10px 14px;
+  border:1px solid #3a3a3c;
+  background-color: #1f4f6f;
+  color: white;
+  cursor: pointer;
+  margin: 0 6px;
+  transition: transform .2s ease, background-color .2s ease;
+}
+  button:disabled{
+  opacity:0.4;
+  cursor:not-allowed;
+}
+.game-buttons button:hover{
+
+    transform:translateY(-2px);
+
+    background:#2b658d;
+
+}
+
+.game-buttons button:active{
+
+    transform:translateY(1px);
+
+}
+
+.game-buttons button:disabled{
+
+  opacity:.4;
+  cursor:not-allowed;
+
+}

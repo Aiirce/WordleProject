@@ -1,0 +1,86 @@
+.word{
+
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin:35px 0;
+
+}
+
+/* Shake animation */
+
+.word.shake{
+
+    animation:shake .35s;
+
+}
+
+@keyframes shake{
+
+    0%{transform:translateX(0);}
+    20%{transform:translateX(-8px);}
+    40%{transform:translateX(8px);}
+    60%{transform:translateX(-6px);}
+    80%{transform:translateX(6px);}
+    100%{transform:translateX(0);}
+
+}
+
+.letter{
+
+    width:62px;
+    height:62px;
+
+    border:2px solid #8ba76b;
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    background:white;
+
+    color:#1f4f6f;
+
+    font-family:Georgia, serif;
+    font-size:52px;
+    font-weight:bold;
+
+}
+
+/* Pop animation */
+
+.revealed-letter{
+
+    display:inline-block;
+    animation:pop .25s ease-out;
+
+}
+.revlealed-letter.pop{
+    animation:pop.25s ease-out;
+}
+
+@keyframes pop{
+
+    0%{
+
+        transform:scale(.2);
+        opacity:0;
+
+    }
+
+    60%{
+
+        transform:scale(1.2);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+        opacity:1;
+
+    }
+
+}

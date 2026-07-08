@@ -1,0 +1,55 @@
+.hangman-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:40px;
+    
+
+}
+
+.hangman-image{
+
+    width:450px;
+    max-width:90vw;
+    height:auto;
+
+    user-select:none;
+    pointer-events:none;
+}
+.hangman-image.appear{
+
+    animation:appear .25s ease;
+
+}
+
+.part.show{
+
+    opacity:1;
+
+    transform:scale(1);
+
+}
+
+@keyframes appear{
+
+    from{
+
+        transform:scale(.92);
+
+        opacity:.4;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
